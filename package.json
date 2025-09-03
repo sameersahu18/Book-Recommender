@@ -2,6 +2,7 @@
   "dependencies": {
     "bootstrap": "^5.3.8",
     "flask": "^0.2.10",
+    "gunicorn": "^0.0.1-security",
     "requirements": "^2.0.2"
   }
 }
